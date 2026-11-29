@@ -1,0 +1,26 @@
+# Dependencies & environments
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# Local AWS credential files
+.aws/
+*credentials*.csv
+*accessKeys*.csv
+aws-credentials*
+
+# Build & OS artifacts
+dist/
+build/
+.DS_Store
+Thumbs.db
