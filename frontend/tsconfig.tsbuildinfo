@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/api.ts","./src/main.tsx","./src/pdfexport.ts","./src/types.ts","./src/vite-env.d.ts","./src/components/aicoachcard.tsx","./src/components/forensicssection.tsx","./src/components/herokpis.tsx","./src/components/recentshiftstable.tsx","./src/components/shiftloggerpanel.tsx","./src/components/topbar.tsx"],"version":"5.9.3"}
